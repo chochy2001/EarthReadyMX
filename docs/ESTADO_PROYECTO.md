@@ -145,7 +145,7 @@ El logo esta en `~/Downloads/Logo_app_terremoto.png` (1024x1024).
 
 ```bash
 # Typecheck
-cd /Users/jorgesalgadomiranda/Documents/Apps/EarthReadyMXFinal.swiftpm
+cd <repo-root>
 ls *.swift | grep -v Package.swift | xargs swiftc -typecheck \
   -target arm64-apple-ios16.0-simulator \
   -sdk $(xcrun --sdk iphonesimulator --show-sdk-path) \
